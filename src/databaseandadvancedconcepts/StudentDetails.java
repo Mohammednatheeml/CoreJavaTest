@@ -1,4 +1,4 @@
-package JDBC;
+package databaseandadvancedconcepts;
 
 
 import java.sql.*;
